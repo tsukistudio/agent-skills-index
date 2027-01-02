@@ -1,6 +1,6 @@
 # agent-skills-index
 
-Indeks seri repo skill untuk AI agent, dikelompokkan per klaster supaya bisa diambil seperlunya, tidak harus semuanya. Total 223 skill di 16 repo klaster. Format tiap skill: folder berisi `SKILL.md` (frontmatter `name` + `description`) plus file pendukung; bisa dipakai Muse, Claude Code, dan agent lain yang membaca format Agent Skills.
+Indeks seri repo skill untuk AI agent, dikelompokkan per klaster supaya bisa diambil seperlunya, tidak harus semuanya. Total 225 skill di 16 repo klaster. Format tiap skill: folder berisi `SKILL.md` (frontmatter `name` + `description`) plus file pendukung; bisa dipakai Muse, Claude Code, dan agent lain yang membaca format Agent Skills.
 
 | Repo klaster | Skill | Isi |
 |---|---:|---|
@@ -17,7 +17,7 @@ Indeks seri repo skill untuk AI agent, dikelompokkan per klaster supaya bisa dia
 | [agent-skills-motion-design](https://github.com/tsukistudio/agent-skills-motion-design) | 8 | Motion design: GSAP, Anime.js, Motion, Konva, prinsip timing/easing |
 | [agent-skills-seo](https://github.com/tsukistudio/agent-skills-seo) | 9 | SEO, AI search (AEO/GEO), ASO, schema, site architecture, link building |
 | [agent-skills-social-media](https://github.com/tsukistudio/agent-skills-social-media) | 5 | Social media content, community, overlays, viral post remake |
-| [agent-skills-video-animation](https://github.com/tsukistudio/agent-skills-video-animation) | 28 | Animasi & explainer video dari kode: Remotion, HyperFrames, Manim, three.js, stickman |
+| [agent-skills-video-animation](https://github.com/tsukistudio/agent-skills-video-animation) | 30 | Animasi & explainer video dari kode: Remotion, HyperFrames, Manim, three.js, stickman |
 | [agent-skills-video-editing](https://github.com/tsukistudio/agent-skills-video-editing) | 17 | Edit video: ffmpeg, caption, clipping, transisi, sound, riset footage |
 | [agent-skills-visual-styles](https://github.com/tsukistudio/agent-skills-visual-styles) | 11 | Gaya visual, mood, genre, dan world-building untuk gambar/animasi/3D |
 
